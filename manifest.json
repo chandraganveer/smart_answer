@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Simple ChatGPT Prompt Enhancer",
+  "version": "1.0",
+  "description": "Automatically appends extra instructions to ChatGPT prompts",
+  "host_permissions": ["https://chatgpt.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
